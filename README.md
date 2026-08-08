@@ -34,4 +34,8 @@ Evaluation should be deterministic, chronological, account-free, and explicit ab
 
 This template is not financial advice. Derivatives are high-risk instruments, and research results may be incomplete, incorrect, or non-reproducible.
 
+## License
+
+Licensed under the [MIT License](LICENSE). Copyright (c) 2026 `silarin`.
+
 See [SECURITY.md](SECURITY.md) for credential and vulnerability reporting guidance.
