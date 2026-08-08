@@ -36,7 +36,7 @@ for manifest_path in ROOT.rglob("Cargo.toml"):
 
 for secret_name in (".env", "id_rsa", "id_ed25519"):
     if any(path.is_file() for path in ROOT.rglob(secret_name)):
-        fail(f"prohibited secret-shaped file: {secret_name}")
+        fail("prohibited secret-shaped file found")
 
 crate_roots = list(ROOT.glob("crates/*/src/lib.rs")) + list(ROOT.glob("crates/*/src/main.rs"))
 if not crate_roots:
