@@ -1,0 +1,14 @@
+/target/
+/.data/
+*.partial
+*.jsonl
+*.jsonl.zst
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+.DS_Store

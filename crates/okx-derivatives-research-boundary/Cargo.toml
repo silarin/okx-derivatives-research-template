@@ -1,0 +1,12 @@
+[package]
+name = "okx-derivatives-research-boundary"
+description = "Fail-closed declarations for credential-free OKX derivatives research"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[lints]
+workspace = true
