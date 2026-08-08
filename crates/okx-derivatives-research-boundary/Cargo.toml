@@ -1,6 +1,7 @@
 [package]
 name = "okx-derivatives-research-boundary"
 description = "Fail-closed declarations for credential-free OKX derivatives research"
+authors.workspace = true
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
